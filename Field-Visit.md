@@ -5,7 +5,7 @@ Location :- Horana fish breeding farm
             In the industry the current fish counting and gender sorting method used is the traditional method of counting by hand. Which is very tedious and error prone method which highly depends on the person counting. Not to mention the time taken for this process is very long. As the fish exporting quantity could vary to high as 45000 fish per batch this is a very long and troublesome process. Fish are farmed in 5 x 5
 
 
-    ###Fish Gender Sorting
+    ### Fish Gender Sorting
             Fish gender sorting is done by hand. Person Sitting with three buckets each for,
                             1) Female Fish [ bkt1 ]
                             2) Male fish  [ bkt2 ]
