@@ -14,4 +14,5 @@ Fish gender sorting is done by hand. Person Sitting with three buckets each for,
 Person Sitting will take a fish from the bkt3 to a fish net and put it to a small transparent cup and look for a distinct black dot in the fish body which belongs to Male fish. Using that as his base he will sort the fish into the buckets. Which is very messy with lots flows.As an example it heavily depends on the persons condition who does this process which will very quickly tired the persons eyes who focus for a little dot in the fishes body.
 
 #### Fish Counting     
-             Fish counting is also done by hand.
+Fish counting is also done by hand. Below is an example for a such video.
+
